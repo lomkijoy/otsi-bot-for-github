@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.env
+audio_messages.json
+covers/
+favorites.json
+users.json
+channel_state.json
+bot.log
+bot.err.log
+updates.json
+*.zip
+
+# audio_cache.json is NOT ignored: it holds Telegram file_id values for all
+# tracks and must be in the repository so the bot can play music on a cloud
+# host where there is no local music folder.
+restart.ps1
